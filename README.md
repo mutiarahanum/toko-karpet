@@ -1,72 +1,78 @@
-# Aplikasi Inventori Dengan Framework CodeIgniter 3 & Template SB Admin 2
+# Toko Raja Karpet
 
-### Kenapa saya membuat aplikasi ini?
+This is a custom web-based application built for managing inventory and distribution at Toko Raja Karpet.
 
-Ini merupakan aplikasi yang akan saya jadikan sebagai portfolio. Sebenarnya saya sudah banyak membuat banyak aplikasi berbasis web, namun saya lupa membackupnya. Jadi saya harus mengulang lagi dari awal demi portfolio. Selain sebagai portfolio, contoh aplikasi ini juga bisa saya jadikan sebagai latihan untuk mengasah skill koding saya.
+## 🔧 Features
+- Real-time tracking of carpet stock and transactions
+- Manual testing and QA process implemented
+- Built using PHP, MySQL, HTML, CSS, and Bootstrap
 
-### Untuk siapa sih aplikasi ini?
+## 🧪 QA Focus
+- Functional testing with manual test cases
+- Bug tracking and documentation
+- Test data preparation using SQL queries
 
-Untuk kalian semua yang mau belajar atau yang butuh inspirasi tentang aplikasi berbasis web terutama yang menggunakan PHP dan MySQL.
+## 📁 Technologies
+- PHP, MySQL
+- Bootstrap, HTML, CSS
+- Manual QA Testing
 
-### Boleh ga memodifikasi aplikasi ini?
+## 🚀 How to Run
+1. Clone this repo
+2. Import `database.sql` into your MySQL server
+3. Run the project using a local PHP server (e.g., XAMPP)
 
-Jawabanya adalah **sangat sangat boleh!** Tapi ingat tetap sertakan siapa yang membuat aplikasi ini. 
+---
 
-### Kalo di jual boleh ga?
+Kalau kamu ingin, aku bisa bantu buatkan file README lengkap, tinggal kamu copy-paste ke repo kamu. Mau?
 
-**Dilarang Keras!** Karena ini aplikasi bener bener gratis dan bebas bagi siapapun yang menggunakan dan ingin memodifikasinya.
 
-### Fiturnya apa saja sih?
-Untuk fiturnya masih sangas sederhana, contohnya sebagai berikut
-1. **Modul Authentikasi**
-   
-   Di modul ini saya membuat fitur untuk login dan logout.
-   
-2. **Modul Data Barang**
-   
-   Di modul ini saya membuat fitur untuk melihat, menambah, mengubah, menghapus dan meng-ekspor data barang.
-   
-3. **Modul Data Customer**
+You said:
+iya mau, dan bagaimana cara mengeditkan, kan sudah aku upload di github
 
-   Di modul ini saya membuat fitur untuk melihat, menambah, mengubah, menghapus dan meng-ekspor data Cutomer.
-   
-4. **Modul Data Supplier**
+ChatGPT said:
+Mantap! 😄 Aku bantu buatkan isi README.md yang cocok untuk project kamu sebagai portofolio QA dan software development. Tapi sebelum itu, aku jelaskan dulu cara mengedit file README.md langsung di GitHub, ya — gampang kok!
 
-   Di modul ini saya membuat fitur untuk melihat, menambah, mengubah, menghapus dan meng-ekspor data Supplier.
-   
-5. **Modul Data Petugas**
+✏️ Cara Edit README.md Langsung di GitHub (tanpa harus upload ulang):
+Buka repository kamu di GitHub:
+🔗 https://github.com/mutiarahanum/toko-karpet
 
-   Di modul ini saya membuat fitur untuk melihat, menambah, mengubah, menghapus dan meng-ekspor data Petugas.
-   
-6. **Modul Transaksi Penerimaan**
+Klik file README.md
 
-   Di modul ini saya membuat fitur untuk melihat, menambah, menghapus dan meng-ekspor transaksi penerimaan.
-   
-7. **Modul Transaksi Pengeluaran**
+Klik ikon ✏️ (Edit this file) di kanan atas file viewer
 
-   Di modul ini saya membuat fitur untuk melihat, menambah, menghapus dan meng-ekspor transaksi pengeluaran.
+Ganti isi file dengan teks yang aku berikan di bawah 👇
 
-8. **Modul Manajemen Akun**
+Scroll ke bawah, isi kolom "Commit changes" (boleh dibiarkan default)
 
-   Di modul ini saya hanya membuat fitur untuk melihat dan menghapus akun.
-	 
-### Role
-Terdapat Dua Role yaitu `admin` & `petugas`
+Klik "Commit changes"
 
-### Instalasi & Konfigurasi
+✅ File akan langsung terupdate di GitHub repo kamu!
 
-Untuk cara instalasi dan konfigurasi caranya sangat mudah
+📄 Contoh Isi README.md (Untuk Toko Raja Karpet)
+markdown
+Copy code
+# Toko Raja Karpet
 
-1. Kalian download atau clone repositori ini
-2. Masuk ke folder project ini
-3. Lalu buka terminal dan jalankan `composer install`
-4. Selanjutnya kalian bisa buka file `application/config/config.php` 
-5. Ubah isi dari variable `$config['base_url']` dengan `http://localhost/namafolder/`
-6. Untuk `namafolder` silahkan kalian ganti sesuai nama folder dari aplikasi ini di komputer atau laptop kalian
-7. Import `db_inventori.sql` ke database milik kalian
-8. Untuk login `admin` kalian bisa menggunakan username = `nugrohoff` dan password `pwd_nugroho`
-9. Untuk login `petugas` kalian bisa menggunakan username = `PTGS35` dan password `pwd_fanani`
+A custom web-based application built as part of a project to manage inventory and distribution for a local carpet store. This project was developed using PHP and SQL with strong involvement in quality assurance processes.
 
-### Tentang Saya
+---
 
-Fakhrul Nugroho siswa Kelas 12 Jurusan Teknik Komputer Informatika di SMK Negeri 1 Wanareja. https://www.instagram.com/nugrohospace/
+## 🚀 Features
+
+- Inventory management: add, update, delete stock items
+- Transaction monitoring for incoming and outgoing products
+- User-friendly interface for shop staff
+- Basic user authentication
+
+---
+
+## 🧪 Quality Assurance Focus
+
+This project also highlights manual QA processes:
+
+- Created test scenarios and manual test cases for each feature
+- Performed functional testing and logged bugs found
+- Prepared and manipulated test data using SQL queries
+- Collaborated with end-users for feedback and usability testing
+- Improved system quality based on testing results
